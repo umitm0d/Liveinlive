@@ -15,6 +15,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6af6f3a142746daf396f27ab&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/baska-b246l252m(2).jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0009dbd048d568da6770f2&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bhb.jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bugra.jpg" group-title="STARTV Dizileri",TR: Tuzlu Kahve 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a97c234a46e38b3a3925061&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fd.png" group-title="STARTV Dizileri",TR: Tuzlu Kahve 2. Bölüm
@@ -3385,33 +3387,203 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62507&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0c535b5f48528b297fc053fd.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 13. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62579&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/07b45dda41d7851b0ba102ee.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59561&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e3ce60ad4f82a136bca10337.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59717&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2eb765304597a123e1d87117.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59882&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0f8b86ab41b0a79894d3a399.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60038&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d014a0fc40b08529660c6c70.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60171&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79835cd5496abd376c2610af.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60317&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d2c0cb504f35a01febb7847c.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60442&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/43a6a27a40588e50b8085817.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60597&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f3e8e98345c1aeef2bda08db.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60705&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e57a37fd4a489cb3e32c8332.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60826&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c055e7a54fdd9e9293a01164.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60967&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dfa8969e46db91d1dec59ee8.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61095&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3610a2e54901bce55959274c.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61275&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/91b4cc1a4f71862c5cd1d71f.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61454&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7a256b97482cbdc4089ec4c4.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61539&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1054. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f9ebd068417daffe2708d069.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1054. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51340&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1055. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/52b75489426b8765996fc3fe.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1055. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51355&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1056. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d72453334d8098ac8ea51a26.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1056. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51360&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1057. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/acda1e084ddf9f26b1e7e7d6.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1057. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51371&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1058. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/488835c74a1db0b9afcd0203.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1058. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51384&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1059. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/77a42a284e5a92b9a04da23f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1059. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51395&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1060. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/80ccabec45779ed288378b1d.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1060. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51413&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1061. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/233d84e8431f8a5870538119.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1061. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51421&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1062. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7917cdb49b3b4a7f8be299b.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1062. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51437&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1063. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ed8cbf464b6582172beaf4c4.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1063. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51445&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1064. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6964ced241b6b2606ae4af76.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1064. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51489&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1065. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/47edffb34f658e9d39a022e3.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1065. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51502&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1066. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ae04aa974d37aa27810b4513.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1066. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51529&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1067. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/885528ad44a297ecd9bf23e3.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1067. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51553&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1068. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2704311b488480ab162a1ea2.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1068. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51571&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1069. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/82ef45684b269ca354fcf6cf.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1069. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51619&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1070. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5034b09748d38a17b1e19023.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1070. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51650&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1071. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/09ec798645cea481e696994e.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1071. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51673&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1072. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f28698c94640968d6ba3fe70.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1072. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51686&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1073. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d8fcbc2b46d6a69b2ae6faa7.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1073. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51704&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1074. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/00750454479b9d5a0f5e6b68.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1074. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51744&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1075. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/378534ac49e990bc056ebb60.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1075. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51759&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1076. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/88a2652b4e8db303ab7f1950.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1076. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51789&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1077. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5c05becb4e0a95d32da31e51.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1077. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51823&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1078. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/87e519e14fea832060fa91d0.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1078. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51824&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1079. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0088207b4b64a99759c3db4d.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1079. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51839&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1080. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c13e19704f9b984d741a75e4.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1080. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51845&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1081. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e97f99174f1aa12e00fdc274.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1081. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51866&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1082. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/380bbf8b411f882f7d7def97.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1082. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51887&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1083. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a7fcbb9048ba9ceff79b74f4.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1083. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51901&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1084. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/38ebde4c4ff390084e0b01a8.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1084. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51918&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1085. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9a82010a45e8afe95ce3f1a9.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1085. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51954&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1086. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2abac62f4f4289708176eb3f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1086. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51987&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1087. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a7c8749a49c1a302ca8b953c.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1087. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52009&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1088. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4e84c1e6449999db5348807f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1088. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52030&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1089. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3f7a429b4c7490300b1e081c.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1089. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52074&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1090. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/92fd77b84221acdc4516e199.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1090. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52095&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1091. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/01be8bda426093751042aac8.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1091. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52124&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1092. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc1eb2cb49f49b6f9aeadd38.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1092. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52148&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1093. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79acb243476385eb5668d38f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1093. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52182&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1094. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a4826b094b66a668915b04c0.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1094. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52200&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1095. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/67ed51484ec9bab6ff007bc5.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1095. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52234&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1096. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6b3d253f4c7abaa0cbef2c95.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1096. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52239&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1097. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ce3609ac44f288251bdde606.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1097. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52274&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1098. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/62f484754fb08fe718b28abc.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1098. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52293&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1099. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/744f186c472dbe095d0cddb4.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1099. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52318&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1100. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ebe873b04853891ed9433387.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1100. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52350&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1101. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5cb7fa5d48ed98d86d14658b.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1101. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52374&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1102. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f3aadb642e1956d8c1cbffa.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1102. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52400&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1103. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/14504509407288a5769723ce.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1103. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52429&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1104. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/75ffb606486693c23cd2c1be.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1104. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52474&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1105. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e6f369544cec9477c3616386.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1105. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52491&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1106. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3ff6d486483ba9a209c15511.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1106. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52514&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1107. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a0f693f440589b51322c6a27.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1107. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52537&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1108. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/05b5d90140b594d450694d9b.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1108. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52553&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1109. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/86400f5b4a3cb521e4f58b8a.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1109. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52595&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1110. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/29262e464cc8b47b5e1a688d.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1110. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52620&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1111. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5e84d1bb4db585d12d37bb41.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1111. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52640&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1112. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ae9143b0409ca503201a5f89.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1112. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52670&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1113. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/783c3f5b48fba90fb8685ba8.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1113. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52694&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1114. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/52dab3514e7ba726921656e1.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1114. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52731&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1115. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e7fd61c842a7ac05570de67f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1115. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52760&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1116. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/401cd9d2444999b4cd5eeac6.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1116. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52784&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1117. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0d6296324eca9755e4d29dac.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1117. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52822&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1118. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/715fd461407f93293f84418f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1118. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52848&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1119. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/83927acf4268a70cf5938183.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1119. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52893&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1120. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/efc5f9fe4a9fbb710b095ab7.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1120. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a4235386fed5312c8b279&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1121. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b480063141eeb333eab9d2c0.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1121. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a4237386fed5312c8b27b&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1122. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a5dbb1964d37834098cb2df1.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1122. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52953&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1123. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/872d873c48f1bb1f6503c271.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1123. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52971&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1124. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/44aa9e16418abcc0885bd072.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1124. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53015&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1125. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/551d581f4dcdaa7cb4f45129.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1125. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53039&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1126. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/df362f49423bad80b3745b45.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1126. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53068&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1127. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/719882e54ec7a5622227ebf0.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1127. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53096&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1128. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ea79dc24a6c9ed492458b47.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1128. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53127&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1129. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f54d7bb84f188738eac25fe9.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1129. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53148&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1130. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/06b53e19486c8b5f55aa1f1f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1130. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53219&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1131. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/708abb4a478dae54efa392ca.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1131. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53233&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1132. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/738a08224c259aff75cf5d42.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1132. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53252&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1133. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8c9c58504adea6c92ba191a2.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1133. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53279&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1134. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/61fcb25a46f3a5fde49fcd76.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1134. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53326&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1135. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/51fcfc884143a521aa03ab3f.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1135. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53350&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1136. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6e1537b84c289f13cbf42dcd.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1136. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53374&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1137. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bd3d7139441aa29ce9a2a3d2.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1137. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53387&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1138. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/389e0a6d4250980b62cea058.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1138. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53390&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1139. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/561c3ef54c988eb9a837f58b.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1139. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53445&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1140. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e39b65c943328d54afada4a8.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1140. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53476&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1141. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a1434d454d0e9358f9107d28.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1141. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53500&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1142. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1e64bdab412fb9fe0a7ba5cb.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1142. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53502&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1143. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e8be5e9a4f80847e9a74384d.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1143. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53526&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1144. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1eb8bd33437dac28300d8259.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1144. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53547&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1145. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/92d394f44f3c8b11d25203de.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1145. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53575&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1146. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/63678d0a4434823d17570b06.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1146. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53586&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1147. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f7982b774027a094942027fc.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1147. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53605&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1148. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2e34a889474ca27ba0b20444.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1148. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53628&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1149. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/69b4aae54ef29d644da2fd97.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1149. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53672&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1150. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/832c2f974a0c9512b50b0bc0.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1150. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53706&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1151. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3e4b9a814812b0122c556662.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1151. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53727&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1152. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/65983b9c49f09c0cd7ac991c.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1152. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53740&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Deniz Yıldızı 1153. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/78991efb4897924c66602ee4.jpg" group-title="STARTV Dizileri",TR: Deniz Yıldızı 1153. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53766&SecretKey=NtvApiSecret2014*&.m3u8
