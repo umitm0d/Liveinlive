@@ -83,6 +83,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1150e9d048d568da677632&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sevdiğim Sensin 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/sevdigim(6).jpg" group-title="STARTV Dizileri",TR: Sevdiğim Sensin 28. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b192912d048d568da677937&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sevdiğim Sensin 29. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/sev-bolum.jpg" group-title="STARTV Dizileri",TR: Sevdiğim Sensin 29. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b237242bd2a1d5e0ac32e18&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çirkin 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/kapak(47).jpg" group-title="STARTV Dizileri",TR: Çirkin 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69c7edd6c51e175df4aee164&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çirkin 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cirkin1920.jpg" group-title="STARTV Dizileri",TR: Çirkin 2. Bölüm
@@ -3301,91 +3303,71 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67696&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 33. Bölüm 'Final'" tvg-logo="https://media.startv.com.tr/star-tv/images/458081084820b429f79e6be3.jpg" group-title="STARTV Dizileri",TR: Anne 33. Bölüm 'Final'
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67784&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/11bbf94b4cdeb2410ca1b50c.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52657&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0d37a97a44fa8d73fb8d1601.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52814&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d552828349c9b0d792161700.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52966&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7ffccf284589af236eec714a.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53093&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/88b6b0b3463ba681a790fa41.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 10.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53267&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Urfalıyam Ezelden 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c61d46214f9ebbb1c3d5e757.jpg" group-title="STARTV Dizileri",TR: Urfalıyam Ezelden 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53393&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6bd1b15241ecb53a0fc58e75.jpg" group-title="STARTV Dizileri",TR: Firar 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31002_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 34. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7149a2c241bcb648859d3180.jpg" group-title="STARTV Dizileri",TR: Firar 34. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36290_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar Aklı firar, gönlü firar, hayattan firar..." tvg-logo="https://media.startv.com.tr/star-tv/images/994a6a66499ba6ed59ad0381.jpg" group-title="STARTV Dizileri",TR: Firar Aklı firar, gönlü firar, hayattan firar...
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30937&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/78b7771b4d06a60495af0fd3.jpg" group-title="STARTV Dizileri",TR: Firar 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31011_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f5790af744a982f5a1650bf6.jpg" group-title="STARTV Dizileri",TR: Firar 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31042_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ad86402a4e5f9ae60e7bf066.jpg" group-title="STARTV Dizileri",TR: Firar 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31060_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 5.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e4e4a5da47d0bdadab508a2b.jpg" group-title="STARTV Dizileri",TR: Firar 5.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31082_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0bf5b431433190f1204d2c61.jpg" group-title="STARTV Dizileri",TR: Firar 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31108_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/12d7d21044548b6baff47f21.jpg" group-title="STARTV Dizileri",TR: Firar 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31113_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3f4c0bcc44e5bd0df2b119ce.jpg" group-title="STARTV Dizileri",TR: Firar 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31135_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6d519f774b3bb9f490fbaae9.jpg" group-title="STARTV Dizileri",TR: Firar 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31157_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar Özel Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/135673d34fdd8a6232b3d375.jpg" group-title="STARTV Dizileri",TR: Firar Özel Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31142&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/897dd86e47a58da42e36db4a.jpg" group-title="STARTV Dizileri",TR: Firar 10.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31202_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 11.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bf28aa85404db8b72575aef0.jpg" group-title="STARTV Dizileri",TR: Firar 11.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31225_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dbc23ace46a0895a906e7edd.jpg" group-title="STARTV Dizileri",TR: Firar 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31242_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/16c5d00a456c8b7268f4135d.jpg" group-title="STARTV Dizileri",TR: Firar 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31273_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 14.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3d7b6634460ca43954051f44.jpg" group-title="STARTV Dizileri",TR: Firar 14.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31286_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 15.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2d87f64f4dc881073708b0ca.jpg" group-title="STARTV Dizileri",TR: Firar 15.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31317_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 16.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fe7046f04541b5e10413d789.jpg" group-title="STARTV Dizileri",TR: Firar 16.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31343_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 17.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/62808d8b4920a21570e763ae.jpg" group-title="STARTV Dizileri",TR: Firar 17.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31367_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ce14daea46e3bab0b21cff67.jpg" group-title="STARTV Dizileri",TR: Firar 18. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31399_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 19.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/90ce32024da799fb8f461265.jpg" group-title="STARTV Dizileri",TR: Firar 19.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31423_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/35a38e8b43cbbe9c889488ba.jpg" group-title="STARTV Dizileri",TR: Firar 20. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31451_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 21.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/11b8460c4f71a304bb0ea900.jpg" group-title="STARTV Dizileri",TR: Firar 21.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31476_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 22.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a9ab910147f48ad640037f19.jpg" group-title="STARTV Dizileri",TR: Firar 22.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31522_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 23.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5e9975144697b603b29df9fd.jpg" group-title="STARTV Dizileri",TR: Firar 23.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31549_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 24.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8ca16504482bbb1d35c355c3.jpg" group-title="STARTV Dizileri",TR: Firar 24.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31599_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 25.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/58e23cea48b9bb48dce3dc48.jpg" group-title="STARTV Dizileri",TR: Firar 25.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31651_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 26.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b900b5394b80a00a69a78e77.jpg" group-title="STARTV Dizileri",TR: Firar 26.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31684_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 27.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d52440264dd4b415286a1333.jpg" group-title="STARTV Dizileri",TR: Firar 27.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31736_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 28.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/42d4edb0487185ae6c46af2d.jpg" group-title="STARTV Dizileri",TR: Firar 28.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31784_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 29.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3ac4daf64a2aa466bce8f510.jpg" group-title="STARTV Dizileri",TR: Firar 29.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31829_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 30. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7b4bb0914a58948225db733f.jpg" group-title="STARTV Dizileri",TR: Firar 30. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31860_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 31.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/df6e13f44415b453409bdad7.jpg" group-title="STARTV Dizileri",TR: Firar 31.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31886_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 32. Bölüm Fragmanı" tvg-logo="https://media.startv.com.tr/star-tv/images/e4bb593a4b128c171a4120bd.jpg" group-title="STARTV Dizileri",TR: Firar 32. Bölüm Fragmanı
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31909&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 32.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/07224f844476876c855f4c11.jpg" group-title="STARTV Dizileri",TR: Firar 32.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_35899_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 33.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1dad6d8b43ef8317198c01d7.jpg" group-title="STARTV Dizileri",TR: Firar 33.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36118_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Firar 35. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/92abdb654a7b9246726edd09.jpg" group-title="STARTV Dizileri",TR: Firar 35. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36521_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/23019d644462a70fedf9e464.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62272&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4e0ed58c4fea99dd7bbb5c80.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62382&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c0349dc64fafabad628246f1.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62461&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3bfd10bc4c6599da6d9398d9.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62506&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60e111c74517b1e818125c48.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62574&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/44a9301b4d5981f8330303ad.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62628&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ade51ec245278d5d344fa16a.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62662&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/186da12b49b4970711c1e57c.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62705&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cb1ca7d141d3965c201db093.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62158&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/265ee3524c79a5a460c9ccba.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62287&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/17dd3cc54fd59490c93d0338.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62398&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7763a6b452187cd03be2dae.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62476&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79b8fc3d48478748f2cf8e35.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62508&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f74928204f25af3440252c62.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62545&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/88af3419417991ad770229d1.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62603&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fc3ba03c43e8a8e83ef47504.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62630&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1d9ccd2540a88e32d67051d0.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62667&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3918425a40dc9d53be7e0beb.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 10.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62713&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/43edd4c045f5bd79088b164a.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62751&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f8c87e44494fa4ac35f95c5d.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62796&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/99abfe7847a6894d042efec0.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62844&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ccebe12b4045be9195f015fc.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62986&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/26e0e15440d5b053947d6afe.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63078&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e5b2659a4331898c2e246c27.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63165&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/50ca11de42228e195d4dd4cd.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63261&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4d4cd1cd40bea160aba32d1e.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63377&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/24e08a8c4fcaaab744df2fa1.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63468&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/152c19f64e5597f69b506712.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63630&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/20414fd84a22a79b99beebad.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63768&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/65212320487db7a3845d5b13.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 22. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63905&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3355d32f4739acd95742c8d4.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 23. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64020&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/07e2e33348debe98ce8bd8de.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64160&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f5aa6db34880babbf9dfe47e.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64273&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9c48b5044387aafba97744b3.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64409&SecretKey=NtvApiSecret2014*&.m3u8
